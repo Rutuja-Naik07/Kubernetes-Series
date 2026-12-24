@@ -1,4 +1,8 @@
-# Day 1 — Pod, Deployment, Service
+# Day 1 — Kubernetes Fundamentals & Architecture
+
+📄 **Download PDF:** [Kubernetes-Series-Day-1.pdf](Kubernetes-Series-Day-1.pdf)
+
+Topics: What is Kubernetes, Docker vs Kubernetes, architecture, Control Plane, Worker Nodes, API Server, Scheduler, Controller Manager, etcd, Kubelet, kube-proxy, Container Runtime. Pod/Deployment/Service basics below are kept as extra foundation.
 
 **Kubernetes 7 Day Challenge | LearnAndBuildWithRutuja**
 

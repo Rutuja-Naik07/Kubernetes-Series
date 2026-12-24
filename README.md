@@ -2,39 +2,31 @@
 
 **LearnAndBuildWithRutuja**
 
-One week. One main topic daily. Simple words, interview questions, and one scenario question.
+Simple, nice and sweet. One main topic daily, interview questions with how to reply, one scenario, and commands to practise. Not too deep, not too less.
 
-Not too deep. Not too less. Only main topics that help in interviews and real work.
+## Download PDFs
+
+| Day | Topic | PDF |
+|---|---|---|
+| Day 1 | Kubernetes Fundamentals & Architecture | [Kubernetes-Series-Day-1.pdf](day-01/Kubernetes-Series-Day-1.pdf) |
+| Day 2 | Pods, ReplicaSets & Deployments | [Kubernetes-Series-Day-2.pdf](day-02/Kubernetes-Series-Day-2.pdf) |
+| Day 3 | Services & Networking | [Kubernetes-Series-Day-3.pdf](day-03/Kubernetes-Series-Day-3.pdf) |
+| Day 4 | Configuration & Storage | Coming next |
+| Day 5 | Health Checks, Scaling & Security | Coming next |
+| Day 6 | Troubleshooting & CI/CD | Coming next |
+| Day 7 | EKS, AKS & Interview Revision | Coming next |
+
+Click any PDF above on GitHub to view it, or use the download button to save it.
 
 ## 7 Day Plan
 
-| Day | Main Topic | What you will learn |
-|-----|------------|---------------------|
-| Day 1 | Pod, Deployment, Service | How app runs, scales, and gets traffic |
-| Day 2 | ReplicaSet, Namespace, Labels | Copies, separation, and selecting pods |
-| Day 3 | ConfigMap, Secret, Environment Variables | App configuration safely |
-| Day 4 | Volume, PVC, Storage | Data that stays after pod restart |
-| Day 5 | Ingress, LoadBalancer, NodePort | How users reach your app |
-| Day 6 | Probes, Resources, HPA | Health check and autoscaling |
-| Day 7 | Troubleshooting | CrashLoopBackOff, ImagePullBackOff, Pending pod |
-
-## Daily Format
-
-Every day folder has:
-
-1. **Main topic** in simple words
-2. **Interview questions** with short answers — how to reply
-3. **1 scenario-based question** with answer
-4. **Important kubectl commands**
-5. **YAML examples**
-6. **LinkedIn caption** ready to post
-
-## How to Use
-
-- Read one day folder daily
-- Try the kubectl commands yourself
-- Post the learning on LinkedIn
-- Repeat interview answers in your own words
+- **Day 1:** What is Kubernetes, Docker vs Kubernetes, architecture, Control Plane, Worker Nodes, API Server, Scheduler, Controller Manager, etcd, Kubelet, kube-proxy, Container Runtime. *Interview priority: High*
+- **Day 2:** Pod, single/multi-container Pods, ReplicaSet, Deployment, scaling, rolling updates, rollback, Deployment YAML. Hands-on: Nginx deployment, scale to 3. *High*
+- **Day 3:** Service, ClusterIP, NodePort, LoadBalancer, Ingress, Ingress Controller, Pod-to-Pod communication, DNS, networking. Hands-on: NodePort. *High*
+- **Day 4:** ConfigMap, Secret, env vars, PV, PVC, StorageClass, Namespace, requests/limits. *Medium–High*
+- **Day 5:** Liveness/Readiness/Startup probes, HPA, RBAC, ServiceAccount, monitoring, taints/tolerations. *High*
+- **Day 6:** kubectl, CrashLoopBackOff, ImagePullBackOff, Pending, OOMKilled, Service not accessible, Jenkins CI/CD, Helm basics. *Very High*
+- **Day 7:** EKS, AKS, EKS vs self-managed, deploy on EKS, Jenkins integration, Helm, production architecture, scenarios. *Very High*
 
 ---
 
