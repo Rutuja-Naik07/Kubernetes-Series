@@ -11,7 +11,7 @@ Simple, nice and sweet. One main topic daily, interview questions with how to re
 | Day 1 | Kubernetes Fundamentals & Architecture | [Kubernetes-Series-Day-1.pdf](day-01/Kubernetes-Series-Day-1.pdf) |
 | Day 2 | Pods, ReplicaSets & Deployments | [Kubernetes-Series-Day-2.pdf](day-02/Kubernetes-Series-Day-2.pdf) |
 | Day 3 | Services & Networking | [Kubernetes-Series-Day-3.pdf](day-03/Kubernetes-Series-Day-3.pdf) |
-| Day 4 | Configuration & Storage | Coming next |
+| Day 4 | Configuration & Storage | [Kubernetes-Series-Day-4.pdf](day-04/Kubernetes-Series-Day-4.pdf) |
 | Day 5 | Health Checks, Scaling & Security | Coming next |
 | Day 6 | Troubleshooting & CI/CD | Coming next |
 | Day 7 | EKS, AKS & Interview Revision | Coming next |
